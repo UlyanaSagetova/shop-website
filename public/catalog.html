@@ -11,9 +11,9 @@
 
   <header class="header">
     <nav class="nav container">
-      <a href="index.html" class="logo">Зимняя <span>сказка</span> ❄</a>
+      <a href="../index.html" class="logo">Зимняя <span>сказка</span> ❄</a>
       <ul class="nav-links">
-        <li><a href="index.html">Главная</a></li>
+        <li><a href="../index.html">Главная</a></li>
         <li><a href="catalog.html">Каталог</a></li>
         <li><a href="index.html#workshop">Мастер-классы</a></li>
         <li><a href="index.html#contact">Контакты</a></li>
@@ -21,28 +21,104 @@
     </nav>
   </header>
 
-  <main>
+<main>
 
-    <section class="catalog">
-      <div class="container">
-        <div class="section-title">
-          <h2>Каталог игрушек</h2>
-          <p>Выберите свою новогоднюю историю</p>
-        </div>
-
-        <div class="filters">
-          <button class="filter-btn active" data-filter="all">Все</button>
-          <button class="filter-btn" data-filter="balls">Шары</button>
-          <button class="filter-btn" data-filter="figures">Фигурки</button>
-          <button class="filter-btn" data-filter="sets">Наборы</button>
-        </div>
-
-        <div class="product-grid">
-        </div>
+  <section class="catalog">
+    <div class="container">
+      <div class="section-title">
+        <h2>Каталог игрушек</h2>
+        <p>Выберите свою новогоднюю историю</p>
       </div>
-    </section>
 
-  </main>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Все</button>
+        <button class="filter-btn" data-filter="balls">Шары</button>
+        <button class="filter-btn" data-filter="figures">Фигурки</button>
+        <button class="filter-btn" data-filter="sets">Наборы</button>
+      </div>
+
+      <div class="product-grid">
+
+        <article class="card" data-category="balls">
+          <span class="card-badge">Хит</span>
+          <a href="product.html" class="card-link">
+            <div class="card-image"><img src="../img/ball.jpg" alt="" width="800" height="600" loading="lazy"></div>
+            <h3 class="card-title">Рубиновый шар</h3>
+            <div class="card__price">1 200 ₽</div>
+          </a>
+          <button class="btn btn-cart">В корзину</button>
+        </article>
+
+        <article class="card" data-category="figures">
+          <a href="product.html" class="card-link">
+            <div class="card-image"><img src="../img/Product-img2.png" alt="" width="800" height="600" loading="lazy"></div>
+            <h3 class="card-title">Символ года</h3>
+            <div class="card__price">2 500 ₽</div>
+          </a>
+          <button class="btn btn-cart">В корзину</button>
+        </article>
+
+        <article class="card" data-category="balls">
+          <a href="product.html" class="card-link">
+            <div class="card-image"><img src="../img/Product-img3.png" alt="" width="800" height="600" loading="lazy"></div>
+            <h3 class="card-title">Ёлочная игрушка СССР</h3>
+            <div class="card__price">1 450 ₽</div>
+          </a>
+          <button class="btn btn-cart">В корзину</button>
+        </article>
+
+        <article class="card" data-category="figures">
+          <a href="product.html" class="card-link">
+            <div class="card-image"><img src="../img/Product-img4.jpg" alt="" width="800" height="600" loading="lazy"></div>
+            <h3 class="card-title">Фарфоровые коты</h3>
+            <div class="card__price">950 ₽</div>
+          </a>
+          <button class="btn btn-cart">В корзину</button>
+        </article>
+
+        <article class="card" data-category="figures">
+          <a href="product.html" class="card-link">
+            <div class="card-image">🐦</div>
+            <h3 class="card-title">Снегирь</h3>
+            <div class="card__price">1 800 ₽</div>
+          </a>
+          <button class="btn btn-cart">В корзину</button>
+        </article>
+
+        <article class="card" data-category="sets">
+          <span class="card-badge">Хит</span>
+          <a href="product.html" class="card-link">
+            <div class="card-image">🎁</div>
+            <h3 class="card-title">Набор «Зима»</h3>
+            <div class="card__price">3 200 ₽</div>
+          </a>
+          <button class="btn btn-cart">В корзину</button>
+        </article>
+
+        <article class="card" data-category="figures">
+          <span class="card-badge card-badge--new">Новинка</span>
+          <a href="product.html" class="card-link">
+            <div class="card-image">😇</div>
+            <h3 class="card-title">Ангелочек</h3>
+            <div class="card__price">1 900 ₽</div>
+          </a>
+          <button class="btn btn-cart">В корзину</button>
+        </article>
+
+        <article class="card" data-category="figures">
+          <a href="product.html" class="card-link">
+            <div class="card-image">⭐</div>
+            <h3 class="card-title">Звезда</h3>
+            <div class="card__price">1 650 ₽</div>
+          </a>
+          <button class="btn btn-cart">В корзину</button>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</main>
 
   <footer class="footer">
     <div class="container">
