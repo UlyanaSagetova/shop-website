@@ -1,0 +1,74 @@
+/* catalog.css — стили витрины товаров. Автор: Марина */
+
+.catalog {
+  padding: 140px 0 80px;
+  background: var(--cream);
+}
+
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  padding: 10px 24px;
+  background: transparent;
+  border: 2px solid var(--green);
+  color: var(--green-dark);
+  border-radius: 50px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 15px;
+  transition: all 0.2s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  background: var(--green);
+  color: var(--cream);
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.card {
+  background: var(--cream);
+  border-radius: var(--radius);
+  padding: 24px;
+  text-align: center;
+  box-shadow: var(--shadow);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card-image {
+  font-size: 80px;
+  margin-bottom: 16px;
+}
+
+.card-title {
+  color: var(--green-dark);
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+
+.card-price {
+  color: var(--red);
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin-bottom: 16px;
+}
+
+.card .btn {
+  padding: 10px 24px;
+  font-size: 14px;
+}
