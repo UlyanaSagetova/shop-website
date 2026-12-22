@@ -22,3 +22,22 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 });
+
+// Запись на мастер-класс
+const buttons = document.querySelectorAll('.workshop-btn');
+const message = document.querySelector('.contact-form textarea');
+
+let lastMessage = '';
+
+buttons.forEach(button => {
+  button.addEventListener('click', () => {
+    const card = button.closest('.workshop-card');
+    const title = card.querySelector('h3').textContent;
+
+    if (!message.value.trim() || message.value === lastMessage) {
+      lastMessage = 'Здравствуйте! Хочу записаться на мастер-класс «'
+        + title + '».';
+      message.value = lastMessage;
+    }
+  });
+});
