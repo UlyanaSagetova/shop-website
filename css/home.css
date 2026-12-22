@@ -234,3 +234,43 @@
 .contact-form .btn {
   width: 100%;
 }
+/* Карточки мастер-классов */
+.workshop-card {
+  display: flex;
+  flex-direction: column;
+  background: white;
+  padding: 30px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: transform 0.3s;
+}
+
+.workshop-card:hover {
+  transform: translateY(-5px);
+}
+
+.workshop-card h3 {
+  color: var(--green);
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.workshop-card p {
+  margin-bottom: 20px;
+}
+
+.workshop-card span {
+  color: #666;
+  margin-top: auto;
+  margin-bottom: 10px;
+}
+
+.workshop-card strong {
+  color: var(--red);
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.workshop-btn {
+  text-align: center;
+}
